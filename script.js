@@ -78,6 +78,7 @@ let matchedPairs = 0;
 
 const start = document.querySelector(".start");
 start.addEventListener('click', ()=>{
+    start.remove();
     if (gameStarted){
         gameStarted=false;
         gameContainer.classList.remove("not-displayed");
@@ -126,7 +127,6 @@ start.addEventListener('click', ()=>{
                             }
                         }
                     }
-                    
                 }
             })
         }
